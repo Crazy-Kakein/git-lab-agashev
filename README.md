@@ -1,4 +1,5 @@
-# git-lab-agashev (main)
+
+# git-lab-agashev
 
 **Автор:** Агашев Роман
 **Группа:** ФМ-14-26
