@@ -17,3 +17,5 @@ for rating, name in inverted_dict.items():
     print( {rating}, {name})
 
 # Лабораторная 3: доработка в ветке feature/lab3-programming
+
+# доработка в ветке feature/lab3-programming
