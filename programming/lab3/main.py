@@ -15,3 +15,5 @@ inverted_dict = {rating: name for name, rating in d.items()}
 
 for rating, name in inverted_dict.items():
     print( {rating}, {name})
+
+# правка в ветке feature/lab3-programming
